@@ -31,4 +31,3 @@ performance.
 - `notebooks/`: Data exploration, feature extraction and modeling
 - `outputs/`: Figures and results
 - `report/`: One-page scientific summary and significance statement
-- `decisions.md`: Methodological decisions and the reasoning
