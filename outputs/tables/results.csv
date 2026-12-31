@@ -1,0 +1,9 @@
+data,model,auc,auc_low,auc_high,balanced_acc,sensitivity,specificity,average_precision
+All data,Dummy,0.5,0.5,0.5,0.5,0.0,1.0,0.27
+All data,Duration_only,0.674,0.595,0.743,0.624,0.423,0.825,0.542
+All data,Recording_details,0.821,0.76,0.88,0.788,0.718,0.858,0.738
+All data,MFCC,0.65,0.578,0.722,0.626,0.551,0.701,0.39
+2022 only,Dummy,0.5,0.5,0.5,0.5,0.0,1.0,0.185
+2022 only,Duration_only,0.536,0.44,0.633,0.523,0.444,0.601,0.204
+2022 only,Recording_details,0.679,0.586,0.766,0.68,0.511,0.848,0.343
+2022 only,MFCC,0.676,0.576,0.771,0.647,0.578,0.717,0.381
